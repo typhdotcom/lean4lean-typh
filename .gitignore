@@ -9,3 +9,14 @@ __pycache__/
 .venv/
 .pytest_cache/
 .ruff_cache/
+# devenv
+/.devenv*
+/devenv.local.nix
+/devenv.local.yaml
+
+# personal / agent machinery (never published)
+/AGENTS.md
+/CLAUDE.md
+/.claude/
+/.codex/
+/.mcp.json

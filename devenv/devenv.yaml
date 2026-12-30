@@ -1,0 +1,2 @@
+# Workspace-only dependencies. Declare shared inputs in modules/ with project.inputs.
+inputs: {}

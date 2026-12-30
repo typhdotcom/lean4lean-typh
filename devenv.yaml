@@ -1,0 +1,22 @@
+# Entry point, owned by the template. Declare project-specific dev inputs in
+# devenv/devenv.yaml and workspace modules in devenv/*.nix.
+inputs:
+  nixpkgs:
+    url: github:NixOS/nixpkgs/nixpkgs-unstable
+  treefmt-nix:
+    url: github:numtide/treefmt-nix
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
+  flake-parts:
+    url: github:hercules-ci/flake-parts
+    inputs:
+      nixpkgs-lib:
+        follows: nixpkgs
+  project-template:
+    url: git+https://git.typh.com/typh/project-template.git
+    flake: false
+imports:
+  - project-template/harness
+  - ./production
+  - ./devenv
